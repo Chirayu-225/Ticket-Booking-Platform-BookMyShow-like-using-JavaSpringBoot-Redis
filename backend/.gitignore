@@ -2,5 +2,6 @@ target/
 node_modules/
 .env
 *.jar
-frontend/generated/
+**/frontend/generated/
 .vaadin/
+vite.generated.ts
