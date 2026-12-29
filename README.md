@@ -24,6 +24,14 @@ request: no separate frontend, no CORS, no React, one deployable JAR.
 The only JavaScript in the product is Razorpay's `checkout.js` (the payment
 popup only Razorpay can host), driven from Java via `executeJs`.
 
+## Screenshots
+
+![Movie list for Bengaluru with a date strip, demo movies and showtimes at two cinemas](docs/screenshots/movies.png)
+
+![Seat map with three seats selected, others on hold, and the price of the selection](docs/screenshots/seat-map.png)
+
+![Review and pay page showing the held seats, the total and the Razorpay test mode note](docs/screenshots/checkout.png)
+
 ## Running locally
 
 ```bash
